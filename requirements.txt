@@ -1,0 +1,14 @@
+# Herramientas del host (Mac, Conda con Python 3.12).
+# El código del robot corre en MicroPython en la placa, no usa estas librerías.
+
+# Grabar el firmware de MicroPython en el ESP32-C3
+esptool>=4.7
+
+# Subir archivos, correr scripts y abrir la consola de la placa
+mpremote>=1.23
+
+# Autocompletado y tipos de machine/network/espnow en VS Code (opcional)
+micropython-esp32-stubs
+
+# Nota: el driver del OLED (ssd1306) se instala en la placa, no aquí:
+#   mpremote mip install ssd1306   (deploy.sh ya lo hace)

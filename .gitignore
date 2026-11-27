@@ -1,0 +1,6 @@
+.pio/
+reference/arduino-original/.pio/
+.vscode/
+*.bin
+.DS_Store
+__pycache__/
